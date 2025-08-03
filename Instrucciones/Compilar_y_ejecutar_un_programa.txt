@@ -1,0 +1,3 @@
+g++ -o Tema3_01.exe Tema3_01.cpp
+
+./Tema3_01.exe

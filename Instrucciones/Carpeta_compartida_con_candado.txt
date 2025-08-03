@@ -1,0 +1,1 @@
+virtualbox>terminal>sudo adduser $USER vboxsf

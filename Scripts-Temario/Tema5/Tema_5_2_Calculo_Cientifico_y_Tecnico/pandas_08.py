@@ -1,0 +1,15 @@
+import pandas as pd
+# Importación del fichero datos_colesteroles.csv
+df = pd.read_csv('datos_colesteroles.csv', sep=';', decimal=',')
+print('\nInformacion de Dataframe\n ')
+print(df.info())
+print('\n Numero de Filas y Columnas\n ')
+print(df.shape)
+print('\n Numero de elementos\n ')
+print(df.size)
+print('\n Lista con nombres de Columnas\n ')
+print(df.columns)
+print('\n Lista con nombres de Filas\n ')
+print(df.index)
+print('\n Serie con tipos de datos\n ')
+print(df.dtypes)
